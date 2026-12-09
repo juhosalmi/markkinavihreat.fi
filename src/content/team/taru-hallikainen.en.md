@@ -7,6 +7,7 @@ card: '../../assets/team/cards/Taru-Hallikainen.jpg'
 avatar: '../../assets/team/avatars/Taru-Hallikainen.jpg'
 candidateBadge: 'Parliamentary candidate in the Oulu constituency'
 district: oulu
+donationUrl: 'https://www.vihreat.fi/eduskuntavaaliehdokkaat-2027/?kieli=en&vaali=eduskuntavaalit-2027&alue=vp12&ehdokas=hallikainen-taru-10216&valilehti=donate'
 links:
   - type: website
     url: 'https://taruhallikainen.weebly.com/'
