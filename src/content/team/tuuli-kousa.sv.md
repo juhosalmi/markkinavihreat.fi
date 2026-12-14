@@ -4,6 +4,9 @@ name: 'Tuuli Kousa'
 order: 14
 photo: '../../assets/team/Tuuli-Kousa.jpg'
 card: '../../assets/team/cards/Tuuli-Kousa.jpg'
+candidateBadge: 'Riksdagsvalskandidat i Helsingfors'
+district: helsinki
+donationUrl: 'https://www.vihreat.fi/eduskuntavaaliehdokkaat-2027/?kieli=se&vaali=eduskuntavaalit-2027&alue=vp1&ehdokas=kousa-tuuli-10274&valilehti=donate'
 links:
   - type: website
     url: 'https://www.tuulikousa.com'

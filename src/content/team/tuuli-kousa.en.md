@@ -4,6 +4,9 @@ name: 'Tuuli Kousa'
 order: 14
 photo: '../../assets/team/Tuuli-Kousa.jpg'
 card: '../../assets/team/cards/Tuuli-Kousa.jpg'
+candidateBadge: 'Parliamentary candidate in Helsinki'
+district: helsinki
+donationUrl: 'https://www.vihreat.fi/eduskuntavaaliehdokkaat-2027/?kieli=en&vaali=eduskuntavaalit-2027&alue=vp1&ehdokas=kousa-tuuli-10274&valilehti=donate'
 links:
   - type: website
     url: 'https://www.tuulikousa.com'
