@@ -4,6 +4,9 @@ name: 'Lauri Nevanperä'
 order: 20
 photo: '../../assets/team/Lauri-Nevanperä.jpg'
 card: '../../assets/team/cards/Lauri-Nevanperä.jpg'
+candidateBadge: 'Parliamentary candidate in Pirkanmaa'
+district: pirkanmaa
+donationUrl: 'https://www.vihreat.fi/eduskuntavaaliehdokkaat-2027/?kieli=en&vaali=eduskuntavaalit-2027&alue=vp7&ehdokas=nevanper%C3%A4-lauri-10279&valilehti=donate'
 links:
   - type: website
     url: 'https://www.laurinevanpera.fi'
