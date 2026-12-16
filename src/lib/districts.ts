@@ -15,6 +15,7 @@ export const DISTRICTS = [
   'savo-karjala',
   'vaasa',
   'oulu',
+  'lappi',
 ] as const
 
 export type District = (typeof DISTRICTS)[number]
@@ -31,6 +32,7 @@ export const districtNames: Record<Locale, Record<District, string>> = {
     'savo-karjala': 'Savo-Karjala',
     vaasa: 'Vaasan vaalipiiri',
     oulu: 'Oulun vaalipiiri',
+    lappi: 'Lappi',
   },
   sv: {
     helsinki: 'Helsingfors',
@@ -43,6 +45,7 @@ export const districtNames: Record<Locale, Record<District, string>> = {
     'savo-karjala': 'Savolax–Karelen',
     vaasa: 'Vasa valkrets',
     oulu: 'Uleåborgs valkrets',
+    lappi: 'Lappland',
   },
   en: {
     helsinki: 'Helsinki',
@@ -55,5 +58,6 @@ export const districtNames: Record<Locale, Record<District, string>> = {
     'savo-karjala': 'Savo-Karelia',
     vaasa: 'Vaasa constituency',
     oulu: 'Oulu constituency',
+    lappi: 'Lapland',
   },
 }
