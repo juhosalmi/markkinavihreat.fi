@@ -14,6 +14,9 @@ links:
   - type: website
     url: 'https://lavanti.fi/fi/'
     label: 'lavanti.fi'
+  - type: website
+    url: 'https://www.tek.fi/sv/val-kandidat/lauri-lavanti'
+    label: 'Kandidatsida hos TEK'
   - type: mastodon
     url: 'https://mastodon.social/@laurilavanti'
   - type: bluesky

@@ -14,6 +14,9 @@ links:
   - type: website
     url: 'https://lavanti.fi/fi/'
     label: 'lavanti.fi'
+  - type: website
+    url: 'https://www.tek.fi/fi/vaaliehdokas/lauri-lavanti'
+    label: 'TEKin ehdokassivu'
   - type: mastodon
     url: 'https://mastodon.social/@laurilavanti'
   - type: bluesky
