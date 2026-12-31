@@ -42,9 +42,9 @@ slides:
     - src: /ehdotukset/palkalla-pitaa-voida-vaurastua/varallisuustili-3.jpg
       alt: 'Ohjelmistokehittäjä 10 vuoden päästä: nyt 43 900 €, varallisuustilillä 73 100 €, noin 29 200 € enemmän.'
     - src: /ehdotukset/palkalla-pitaa-voida-vaurastua/varallisuustili-4.jpg
-      alt: 'Varhaiskasvatuksen opettaja säästää 300 €/kk: nyt vero vie 120 €, sijoitukseen 180 €, varallisuustilillä 300 €.'
+      alt: 'Varhaiskasvatuksen opettaja säästää 300 €/kk: nyt vero vie 90 €, sijoitukseen 210 €, varallisuustilillä 300 €.'
     - src: /ehdotukset/palkalla-pitaa-voida-vaurastua/varallisuustili-5.jpg
-      alt: 'Varhaiskasvatuksen opettaja 10 vuoden päästä: nyt 29 200 €, varallisuustilillä 48 700 €, noin 19 500 € enemmän.'
+      alt: 'Varhaiskasvatuksen opettaja 10 vuoden päästä: nyt 34 100 €, varallisuustilillä 48 700 €, noin 14 600 € enemmän.'
     - src: /ehdotukset/palkalla-pitaa-voida-vaurastua/varallisuustili-6.jpg
       alt: 'Neljä hyötyä palkansaajalle: isompi alkupääoma, sijoita mihin haluat, vaihda ilman veroa, vero vasta käytöstä.'
     - src: /ehdotukset/palkalla-pitaa-voida-vaurastua/varallisuustili-7.jpg
